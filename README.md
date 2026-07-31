@@ -25,7 +25,7 @@ This Power BI dashboard analyzes smoking-related health risks using healthcare d
 
 ## Dashboard Preview
 
-Health Analytics Dashboard Pic.png
+![Dashboard](Health Analytics Dashboard Pic.png)
 
 ## Project Type
 Portfolio Project | Healthcare Analytics
